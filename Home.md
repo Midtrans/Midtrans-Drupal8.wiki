@@ -6,9 +6,9 @@ Midtrans-Drupal8 is a plugin created for a faster merchant integration process w
 
 ## Payment methods featured
 
-1. [Credit card full payment and other payment methods](https://github.com/Midtrans/Midtrans-Drupal8/wiki/01---Credit-card-fullpayment-and-other-payment-methods)
-2. [Credit card online and offline installment](https://github.com/Midtrans/Midtrans-Drupal8/wiki/02---Credit-card-online-and-offline-installment)
-3. [Promo discount payment](https://github.com/Midtrans/Midtrans-Drupal8/wiki/03---Promo-discount-payment)
+1. [Credit card full payment and other payment methods](https://github.com/Midtrans/Midtrans-Drupal8/wiki/1.-Credit-card-fullpayment-and-other-payment-methods)
+2. [Credit card online and offline installment](https://github.com/Midtrans/Midtrans-Drupal8/wiki/2.-Credit-card-online-and-offline-installment)
+3. [Promo discount payment](https://github.com/Midtrans/Midtrans-Drupal8/wiki/3.-Promo-discount-payment)
 
 ## Get Help
 
